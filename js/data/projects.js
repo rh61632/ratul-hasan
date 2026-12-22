@@ -24,14 +24,14 @@ export const projectsData = [
     title: "Resource-Efficient sEMG-Driven Prosthetic Arm",
     category: "Undergraduate Thesis & Bionic Mechatronics",
     year: "2025 – 2026",
-    shortSummary: "Accessible transradial bionic arm executing deep learning intent classification directly on an ESP32-S3 microcontroller. Features sparse 3-channel anatomical sensing, analog front-end conditioning, unquantized Float32 1D-CNN inference via TFLM, and a 3D-printed anthropomorphic hand.",
-    description: "End-to-end engineering of an accessible transradial prosthetic arm executing deep learning intent classification directly on a commodity ESP32-S3 microcontroller. Features sparse 3-channel anatomical sensing, analog front-end conditioning, unquantized Float32 1D-CNN inference via TFLM, star-ground power isolation, and a tendon-driven 3D-printed anthropomorphic hand under $150 total hardware cost.",
+    shortSummary: "Accessible transradial bionic prosthetic arm translating surface electromyography (sEMG) muscle signals into real-time hand postures using on-device machine learning. Detailed methodology and results withheld pending publication.",
+    description: "B.Sc. capstone thesis at the Myo-Neuro Intelligence Laboratory (MNIL), JUST exploring an accessible, low-cost transradial prosthetic arm powered by surface EMG sensing and embedded machine learning. Full schematics, model architectures, and experimental benchmarks are intentionally withheld pending peer-reviewed publication.",
     highlights: [
-      "Edge Microcontroller: ESP32-S3 @ 240 MHz Float32",
-      "Deep Learning Intent: 1D-CNN + GAP on TFLM",
-      "Analog Front-End: 3-channel sEMG sensing"
+      "Research Area: sEMG Biosignals & Edge ML",
+      "Prototype: 3D-Printed Assistive Hand",
+      "Status: Manuscript Pending Publication"
     ],
-    tags: ["ESP32-S3", "TinyML / TFLM", "1D-CNN + GAP", "Sub-$150 Hardware Cost"],
+    tags: ["sEMG Biosignals", "Embedded ML", "Assistive Robotics"],
     media: "assets/images/thumbnails/prosthetic.jpg",
     mediaAlt: "Resource-Efficient sEMG-Driven Prosthetic Hand Prototype",
     githubUrl: null,

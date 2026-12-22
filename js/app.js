@@ -1,5 +1,5 @@
 import { initThemeToggle } from './theme.js';
-import { projectsData } from './data/projects.js?v=3.3';
+import { projectsData } from './data/projects.js?v=3.5';
 import { renderProjects } from './components/renderProjects.js?v=3.4';
 import { postersData } from './data/posters.js';
 import { renderPosters } from './components/renderPosters.js?v=3.4';
