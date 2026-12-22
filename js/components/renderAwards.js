@@ -1,4 +1,4 @@
-import { getThemedHeaderMarkup } from './cardBanners.js';
+import { getThemedHeaderMarkup } from './cardBanners.js?v=3.4';
 
 export function renderAwards(awards, targetElementId) {
   const container = document.getElementById(targetElementId);
@@ -37,12 +37,6 @@ export function renderAwards(awards, targetElementId) {
          </a>`
       : "";
 
-    // Tags
-    const tagPills = (award.tags || [])
-      .slice(0, 4)
-      .map(tag => `<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-white/60 dark:bg-white/[0.05] border border-slate-200/60 dark:border-white/10 text-slate-600 dark:text-slate-300 whitespace-nowrap">${tag}</span>`)
-      .join("");
-
     const championDecoration = award.isChampion
       ? `<div class="absolute top-0 right-0 w-24 h-24 bg-gradient-to-bl from-amber-500/20 via-brand-500/10 to-transparent rounded-bl-full pointer-events-none"></div>`
       : "";
@@ -51,9 +45,9 @@ export function renderAwards(awards, targetElementId) {
       ? "border-amber-300/60 dark:border-amber-500/30"
       : "border-slate-200/80 dark:border-white/[0.08]";
 
-    const rankPillStyle = award.isChampion
-      ? "bg-amber-500/10 text-amber-700 dark:text-amber-300 border-amber-500/20"
-      : "bg-brand-500/10 text-brand-600 dark:text-brand-400 border-brand-500/20";
+    const rankTextStyle = award.isChampion
+      ? "text-amber-600 dark:text-amber-400"
+      : "text-brand-600 dark:text-brand-400";
 
     return `
       <div class="award-expand-card group relative rounded-3xl p-5 flex flex-col justify-between overflow-hidden cursor-pointer
@@ -82,7 +76,7 @@ export function renderAwards(awards, targetElementId) {
             <div class="flex items-center justify-between gap-2 mt-1 mb-1">
               <div class="flex items-center gap-1.5 min-w-0">
                 <span class="text-xs font-mono font-bold text-brand-600 dark:text-brand-400 shrink-0">${numIndex}</span>
-                <span class="text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded-full border font-semibold truncate flex items-center gap-1 ${rankPillStyle}">
+                <span class="text-[11px] font-mono uppercase tracking-wider font-semibold truncate flex items-center gap-1 ${rankTextStyle}">
                   <i class="${award.icon} text-[10px]"></i> ${award.rank}
                 </span>
               </div>
@@ -108,11 +102,6 @@ export function renderAwards(awards, targetElementId) {
             <p class="award-summary-expanded text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-2">
               ${award.description}
             </p>
-
-            <!-- Tags -->
-            <div class="flex flex-wrap gap-1.5 shrink-0 mt-auto">
-              ${tagPills}
-            </div>
           </div>
         </div>
 

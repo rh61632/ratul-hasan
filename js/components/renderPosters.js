@@ -9,16 +9,6 @@ export function renderPosters(posters, targetElementId) {
       ? 'border-amber-400/40 dark:border-amber-500/30 ring-amber-400/20 dark:ring-amber-500/10 hover:border-amber-500/60 shadow-[0_8px_32px_rgba(245,158,11,0.08)] dark:shadow-[0_8px_32px_rgba(245,158,11,0.15)]'
       : 'border-white/40 dark:border-white/[0.08] ring-white/20 dark:ring-white/[0.05] hover:border-brand-500/50 shadow-[0_8px_32px_rgb(0,0,0,0.06)] dark:shadow-[0_8px_32px_rgb(0,0,0,0.35)]';
 
-    const awardBadge = poster.isWinner && poster.awardUrl
-      ? `<div class="mb-2.5">
-           <a href="${poster.awardUrl}" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-amber-500/10 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 border border-amber-300/50 dark:border-amber-700/50 hover:bg-amber-500/20 transition shadow-sm group/award">
-             <i class="fa-solid fa-trophy text-amber-500 text-[10px]"></i>
-             <span>${poster.awardWon}</span>
-             <i class="fa-solid fa-arrow-right text-[8px] group-hover/award:translate-x-0.5 transition"></i>
-           </a>
-         </div>`
-      : '';
-
     const secondaryBtn = poster.awardUrl
       ? `<a href="${poster.awardUrl}" class="px-2 py-1 sm:px-2.5 sm:py-1.5 rounded-xl text-xs font-semibold text-amber-800 dark:text-amber-200 bg-amber-500/15 hover:bg-amber-500/25 border border-amber-400/40 dark:border-amber-700/40 transition flex items-center gap-1 shrink-0" title="View Competition Win Case Study">
            <i class="fa-solid fa-trophy text-amber-500 text-[10px]"></i>
@@ -30,15 +20,6 @@ export function renderPosters(posters, targetElementId) {
              <i class="fa-solid fa-arrow-right text-[8px]"></i>
            </a>`
         : '');
-
-    const tagPills = poster.tags
-      .slice(0, 3)
-      .map(tag => `<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-white/60 dark:bg-white/[0.05] border border-slate-200/60 dark:border-white/10 text-slate-600 dark:text-slate-300">${tag}</span>`)
-      .join('');
-
-    const moreTags = poster.tags.length > 3
-      ? `<span class="text-[10px] font-mono text-slate-400 self-center">+${poster.tags.length - 3}</span>`
-      : '';
 
     return `
       <div class="poster-card group bg-white/30 dark:bg-slate-900/30 backdrop-blur-2xl rounded-2xl border ${cardBorder} ring-1 p-5 sm:p-6 flex flex-col justify-between hover:bg-white/40 dark:hover:bg-slate-900/40 hover:-translate-y-1.5 transition-all duration-300 relative overflow-hidden">
@@ -59,17 +40,11 @@ export function renderPosters(posters, targetElementId) {
                   <i class="fa-solid fa-expand text-brand-500 text-xs"></i> View Poster
                 </span>
               </div>
-              <!-- Format Badge -->
-              <div class="absolute top-2 right-2 px-1.5 py-0.5 rounded-md bg-black/70 backdrop-blur-md text-[9px] font-mono font-bold text-white uppercase tracking-wider">
-                ${isLandscape ? 'Landscape' : 'Portrait'}
-              </div>
             </div>
-
-            ${awardBadge}
 
             <!-- Metadata Header -->
             <div class="flex items-center justify-between mb-1">
-              <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400 bg-brand-500/10 dark:bg-brand-950/60 px-2 py-0.5 rounded border border-brand-300/40 dark:border-brand-800/40">
+              <span class="text-[11px] font-mono font-semibold uppercase tracking-wider text-brand-600 dark:text-brand-400">
                 ${poster.category}
               </span>
               <span class="text-xs font-mono text-slate-400">${poster.year}</span>
@@ -87,12 +62,6 @@ export function renderPosters(posters, targetElementId) {
             <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-2 line-clamp-2">
               ${poster.summary}
             </p>
-          </div>
-
-          <!-- Tags (Compact top 3) -->
-          <div class="flex flex-wrap items-center gap-1 shrink-0 mt-auto mb-1 overflow-hidden max-h-[24px]">
-            ${tagPills}
-            ${moreTags}
           </div>
         </div>
 

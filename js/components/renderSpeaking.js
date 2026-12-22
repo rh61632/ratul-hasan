@@ -1,4 +1,4 @@
-import { getThemedHeaderMarkup } from './cardBanners.js';
+import { getThemedHeaderMarkup } from './cardBanners.js?v=3.4';
 
 export function renderSpeaking(speakingItems, targetElementId) {
   const container = document.getElementById(targetElementId);
@@ -33,12 +33,6 @@ export function renderSpeaking(speakingItems, targetElementId) {
            <i class="fa-solid fa-circle-check"></i> Documented
          </span>`;
 
-    // Tags
-    const tagPills = (item.tags || [])
-      .slice(0, 4)
-      .map(tag => `<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-white/60 dark:bg-white/[0.05] border border-slate-200/60 dark:border-white/10 text-slate-600 dark:text-slate-300 whitespace-nowrap">${tag}</span>`)
-      .join('');
-
     return `
       <div class="speaking-expand-card group relative rounded-3xl p-5 flex flex-col justify-between overflow-hidden cursor-pointer
                   bg-white/50 dark:bg-[#151824]/60 backdrop-blur-2xl
@@ -64,7 +58,7 @@ export function renderSpeaking(speakingItems, targetElementId) {
             <div class="flex items-center justify-between gap-2 mt-1 mb-1">
               <div class="flex items-center gap-1.5 min-w-0">
                 <span class="text-xs font-mono font-bold text-brand-600 dark:text-brand-400 shrink-0">${numIndex}</span>
-                <span class="text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded-full bg-brand-500/10 text-brand-600 dark:text-brand-400 border border-brand-500/20 font-semibold truncate flex items-center gap-1">
+                <span class="text-[11px] font-mono uppercase tracking-wider text-brand-600 dark:text-brand-400 font-semibold truncate flex items-center gap-1">
                   <i class="${item.icon} text-[10px]"></i> ${item.role}
                 </span>
               </div>
@@ -97,11 +91,6 @@ export function renderSpeaking(speakingItems, targetElementId) {
             <p class="speaking-summary-expanded text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-2">
               ${item.description}
             </p>
-
-            <!-- Tags -->
-            <div class="flex flex-wrap gap-1.5 shrink-0 mt-auto">
-              ${tagPills}
-            </div>
           </div>
         </div>
 

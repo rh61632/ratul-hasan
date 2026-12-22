@@ -250,9 +250,9 @@ body {
     max-width: 275px !important;
     min-width: 240px !important;
     width: 74vw !important;
-    height: 250px !important;
-    min-height: 250px !important;
-    max-height: 250px !important;
+    height: 205px !important;
+    min-height: 205px !important;
+    max-height: 205px !important;
     scroll-snap-align: start !important;
     scroll-snap-stop: normal !important;
     display: flex !important;
@@ -358,29 +358,6 @@ body {
   .award-expand-card .award-summary-expanded,
   .speaking-expand-card .speaking-summary-expanded {
     display: none !important;
-  }
-
-  /* Compact Tags Row */
-  .project-expand-card .flex-wrap,
-  .award-expand-card .flex-wrap,
-  .speaking-expand-card .flex-wrap,
-  .poster-card .flex-wrap,
-  #training-courses .flex-wrap,
-  #field-visits .flex-wrap {
-    max-height: 22px !important;
-    overflow: hidden !important;
-    gap: 0.25rem !important;
-    margin-bottom: 0.15rem !important;
-  }
-  .project-expand-card .flex-wrap span,
-  .award-expand-card .flex-wrap span,
-  .speaking-expand-card .flex-wrap span,
-  .poster-card .flex-wrap span,
-  #training-courses .flex-wrap span,
-  #field-visits .flex-wrap span {
-    font-size: 0.62rem !important;
-    padding: 0.1rem 0.35rem !important;
-    line-height: 1.2 !important;
   }
 
   /* Direct Action Footers on mobile - ALWAYS PINNED, NEVER CUT OFF */
@@ -666,24 +643,6 @@ body {
   :is(.project-detail-body, body:has(header nav a[href*="index.html"])) .text-lg {
     font-size: 0.875rem !important;
     line-height: 1.55 !important;
-  }
-
-  /* Category / Intro Micro-Pills */
-  :is(.project-detail-body, body:has(header nav a[href*="index.html"])) .inline-flex.items-center.gap-2.px-3\.5 {
-    padding: 0.25rem 0.65rem !important;
-    font-size: 0.68rem !important;
-    line-height: 1.3 !important;
-  }
-
-  /* Tech Stack Badges & Keywords */
-  :is(.project-detail-body, body:has(header nav a[href*="index.html"])) .flex.flex-wrap.gap-2 {
-    gap: 0.35rem !important;
-  }
-
-  :is(.project-detail-body, body:has(header nav a[href*="index.html"])) .flex.flex-wrap.gap-2 span {
-    font-size: 0.68rem !important;
-    padding: 0.2rem 0.55rem !important;
-    border-radius: 0.5rem !important;
   }
 
   /* Academic Metadata & Supervisor 4-Grid */

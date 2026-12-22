@@ -40,7 +40,7 @@
       }
     }
   </script>
-  <link rel="stylesheet" href="../css/styles.css?v=3.0">
+  <link rel="stylesheet" href="../css/styles.css?v=3.4">
   <style>
     .diagram-card {
       transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -72,9 +72,6 @@
           <i class="fa-regular fa-sun text-sm dark:hidden"></i>
           <i class="fa-regular fa-moon text-sm hidden dark:block text-brand-300"></i>
         </button>
-        <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold text-brand-700 dark:text-brand-300 bg-brand-500/10 dark:bg-brand-950/60 backdrop-blur-md border border-brand-300/40 dark:border-brand-800/40 flex items-center gap-1.5 shadow-sm">
-          <i class="fa-solid fa-graduation-cap text-xs"></i> B.Sc. Capstone Thesis
-        </span>
       </div>
     </nav>
   </header>
@@ -94,14 +91,6 @@
       <div class="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-brand-500/70 dark:via-brand-400/60 to-transparent"></div>
 
       <div class="relative z-10 max-w-4xl mx-auto text-center space-y-5">
-        <!-- Top Metadata & Pill Bar -->
-        <div class="flex items-center justify-center">
-          <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-mono font-bold uppercase tracking-wider text-brand-700 dark:text-brand-300 bg-brand-500/10 dark:bg-brand-950/60 border border-brand-300/50 dark:border-brand-800/60 shadow-sm">
-            <i class="fa-solid fa-feather-pointed text-brand-500"></i>
-            Dedication
-          </span>
-        </div>
-
         <!-- The Grand Dedication Quote -->
         <blockquote class="my-3 sm:my-5">
           <p class="font-serif italic text-3xl sm:text-4xl md:text-5xl lg:text-[3.25rem] font-medium tracking-normal text-slate-900 dark:text-white leading-tight">
@@ -130,10 +119,6 @@
 
     <!-- Hero Header -->
     <div class="max-w-5xl space-y-4">
-      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono font-bold uppercase tracking-wider text-brand-700 dark:text-brand-300 bg-white/70 dark:bg-brand-950/50 backdrop-blur-md border border-brand-300/50 dark:border-brand-800/50 shadow-sm">
-        <i class="fa-solid fa-microchip"></i>
-        B.Sc. Thesis • Biomedical Engineering &amp; Embedded TinyML
-      </div>
       <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-white font-display tracking-tight leading-tight">
         Resource-Efficient sEMG-Driven Prosthetic Arm
       </h1>
@@ -143,18 +128,6 @@
       <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed text-justify">
         End-to-end design, development, and mechatronic validation of an accessible, intelligent transradial prosthetic arm that executes deep learning intent classification directly on a commodity bare-metal microcontroller (ESP32-S3). By transitioning inference from power-intensive single-board computers (Raspberry Pi, Jetson Nano) to bare-metal hardware and pairing an anatomically justified three-channel sensor array with analog signal conditioning, this project delivers responsive, multi-articulating bionic control within a strict, affordable fabrication budget.
       </p>
-
-      <!-- Technical Chips -->
-      <div class="flex flex-wrap gap-2 pt-2">
-        <span class="text-xs font-mono px-3 py-1 rounded-lg bg-white/60 dark:bg-white/[0.05] backdrop-blur-md border border-slate-200/70 dark:border-white/10 text-slate-700 dark:text-slate-300 shadow-sm"><i class="fa-solid fa-microchip text-brand-500 mr-1.5"></i>ESP32-S3 (Xtensa LX7 @ 240MHz)</span>
-        <span class="text-xs font-mono px-3 py-1 rounded-lg bg-white/60 dark:bg-white/[0.05] backdrop-blur-md border border-slate-200/70 dark:border-white/10 text-slate-700 dark:text-slate-300 shadow-sm"><i class="fa-solid fa-brain text-purple-500 mr-1.5"></i>TinyML / TFLM (Float32 Unquantized)</span>
-        <span class="text-xs font-mono px-3 py-1 rounded-lg bg-white/60 dark:bg-white/[0.05] backdrop-blur-md border border-slate-200/70 dark:border-white/10 text-slate-700 dark:text-slate-300 shadow-sm"><i class="fa-solid fa-wave-square text-sky-500 mr-1.5"></i>3-Channel Sparse sEMG</span>
-        <span class="text-xs font-mono px-3 py-1 rounded-lg bg-white/60 dark:bg-white/[0.05] backdrop-blur-md border border-slate-200/70 dark:border-white/10 text-slate-700 dark:text-slate-300 shadow-sm"><i class="fa-solid fa-layer-group text-emerald-500 mr-1.5"></i>1D-CNN + Global Average Pooling</span>
-        <span class="text-xs font-mono px-3 py-1 rounded-lg bg-white/60 dark:bg-white/[0.05] backdrop-blur-md border border-slate-200/70 dark:border-white/10 text-slate-700 dark:text-slate-300 shadow-sm"><i class="fa-solid fa-shield-halved text-amber-500 mr-1.5"></i>Star-Grounding Isolation</span>
-        <span class="text-xs font-mono px-3 py-1 rounded-lg bg-white/60 dark:bg-white/[0.05] backdrop-blur-md border border-slate-200/70 dark:border-white/10 text-slate-700 dark:text-slate-300 shadow-sm"><i class="fa-solid fa-hand text-pink-500 mr-1.5"></i>Tendon-Driven 3D Kinematics</span>
-        <span class="text-xs font-mono px-3 py-1 rounded-lg bg-white/60 dark:bg-white/[0.05] backdrop-blur-md border border-slate-200/70 dark:border-white/10 text-slate-700 dark:text-slate-300 shadow-sm"><i class="fa-solid fa-filter text-indigo-500 mr-1.5"></i>Rolling Majority-Vote Filter</span>
-        <span class="text-xs font-mono px-3 py-1 rounded-lg bg-white/60 dark:bg-white/[0.05] backdrop-blur-md border border-slate-200/70 dark:border-white/10 text-slate-700 dark:text-slate-300 shadow-sm"><i class="fa-solid fa-dollar-sign text-teal-500 mr-1.5"></i>Sub-$150 Fabrication Cost</span>
-      </div>
     </div>
 
     <!-- Academic Metadata & Journal Non-Disclosure Notice -->
@@ -1150,7 +1123,7 @@
                 <span class="flex items-center gap-1.5"><i class="fa-solid fa-layer-group text-emerald-500"></i> 1D-CNN + GAP</span>
                 <button onclick="openLightbox('assets/images/projects/prosthetic/cnn_architecture.png', '1D-CNN Architecture Diagram', 'Architecture diagram of the selected 1D-CNN illustrating 3x Conv1D layers (64, 128, 256 filters), MaxPooling1D, Global Average Pooling (GAP), Dropout (0.5), and 6-class Softmax classification head totaling 144,070 parameters.')" class="text-brand-500 hover:underline"><i class="fa-solid fa-expand text-[10px]"></i></button>
               </div>
-              <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20 inline-block mt-1">Proposed Baseline • 144k Params</span>
+              <span class="text-[11px] font-mono text-emerald-600 dark:text-emerald-400 inline-block mt-1">Proposed Baseline • 144k Params</span>
             </div>
 
             <div class="cursor-pointer rounded-2xl overflow-hidden bg-white dark:bg-white p-2 border border-slate-200/80 dark:border-white/10 shadow-sm group hover:shadow-md transition" onclick="openLightbox('assets/images/projects/prosthetic/cnn_architecture.png', '1D-CNN Architecture Diagram', 'Architecture diagram of the selected 1D-CNN illustrating 3x Conv1D layers (64, 128, 256 filters), MaxPooling1D, Global Average Pooling (GAP), Dropout (0.5), and 6-class Softmax classification head totaling 144,070 parameters.')">
@@ -1172,7 +1145,7 @@
                 <span class="flex items-center gap-1.5"><i class="fa-solid fa-code-branch text-purple-500"></i> 1D-ResNet</span>
                 <button onclick="openLightbox('assets/images/projects/prosthetic/resnet_architecture.png', '1D-ResNet Deep Architecture', '1D-ResNet architecture diagram featuring 5 residual blocks with identity shortcut connections (y = F(x) + x) and Global Average Pooling totaling 565,126 parameters.')" class="text-brand-500 hover:underline"><i class="fa-solid fa-expand text-[10px]"></i></button>
               </div>
-              <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-purple-500/10 text-purple-600 dark:text-purple-400 border border-purple-500/20 inline-block mt-1">Residual Skip • 565k Params</span>
+              <span class="text-[11px] font-mono text-purple-600 dark:text-purple-400 inline-block mt-1">Residual Skip • 565k Params</span>
             </div>
 
             <div class="cursor-pointer rounded-2xl overflow-hidden bg-white dark:bg-white p-2 border border-slate-200/80 dark:border-white/10 shadow-sm group hover:shadow-md transition" onclick="openLightbox('assets/images/projects/prosthetic/resnet_architecture.png', '1D-ResNet Deep Architecture', '1D-ResNet architecture diagram featuring 5 residual blocks with identity shortcut connections (y = F(x) + x) and Global Average Pooling totaling 565,126 parameters.')">
@@ -1194,7 +1167,7 @@
                 <span class="flex items-center gap-1.5"><i class="fa-solid fa-clock-rotate-left text-sky-500"></i> Bi-LSTM</span>
                 <button onclick="openLightbox('assets/images/projects/prosthetic/lstm_architecture.png', 'LSTM Recurrent Architecture', 'Stacked recurrent Long Short-Term Memory network architecture (117,382 parameters) tracking sequence trajectories across 300 timesteps.')" class="text-brand-500 hover:underline"><i class="fa-solid fa-expand text-[10px]"></i></button>
               </div>
-              <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-sky-500/10 text-sky-600 dark:text-sky-400 border border-sky-500/20 inline-block mt-1">Recurrent Model • 117k Params</span>
+              <span class="text-[11px] font-mono text-sky-600 dark:text-sky-400 inline-block mt-1">Recurrent Model • 117k Params</span>
             </div>
 
             <div class="cursor-pointer rounded-2xl overflow-hidden bg-white dark:bg-white p-2 border border-slate-200/80 dark:border-white/10 shadow-sm group hover:shadow-md transition" onclick="openLightbox('assets/images/projects/prosthetic/lstm_architecture.png', 'LSTM Recurrent Architecture', 'Stacked recurrent Long Short-Term Memory network architecture (117,382 parameters) tracking sequence trajectories across 300 timesteps.')">
@@ -1216,7 +1189,7 @@
                 <span class="flex items-center gap-1.5"><i class="fa-solid fa-network-wired text-indigo-500"></i> Hybrid CNN-LSTM</span>
                 <button onclick="openLightbox('assets/images/projects/prosthetic/hybrid_architecture.png', 'Hybrid CNN-LSTM Architecture', 'Two-stage Hybrid CNN-LSTM architecture combining 2x Conv1D feature extractors with a 64-unit bidirectional LSTM layer totaling 101,958 parameters.')" class="text-brand-500 hover:underline"><i class="fa-solid fa-expand text-[10px]"></i></button>
               </div>
-              <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20 inline-block mt-1">Spatio-Temporal • 102k Params</span>
+              <span class="text-[11px] font-mono text-indigo-600 dark:text-indigo-400 inline-block mt-1">Spatio-Temporal • 102k Params</span>
             </div>
 
             <div class="cursor-pointer rounded-2xl overflow-hidden bg-white dark:bg-white p-2 border border-slate-200/80 dark:border-white/10 shadow-sm group hover:shadow-md transition" onclick="openLightbox('assets/images/projects/prosthetic/hybrid_architecture.png', 'Hybrid CNN-LSTM Architecture', 'Two-stage Hybrid CNN-LSTM architecture combining 2x Conv1D feature extractors with a 64-unit bidirectional LSTM layer totaling 101,958 parameters.')">

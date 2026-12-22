@@ -43,9 +43,6 @@ export function getThemedHeaderMarkup(item, context = 'general') {
           <div class="w-10 h-10 rounded-xl bg-teal-500/10 border border-teal-400/30 text-teal-400 flex items-center justify-center text-lg shadow-[0_0_20px_rgba(20,184,166,0.25)] group-hover:scale-110 transition-transform duration-300">
             <i class="fa-solid fa-industry"></i>
           </div>
-          <span class="mt-2 text-[10px] font-mono tracking-wider uppercase font-semibold text-teal-200 px-2.5 py-0.5 rounded-full bg-teal-950/85 border border-teal-500/30 backdrop-blur-md shadow-sm">
-            PLC, DCS & Factory Automation
-          </span>
         </div>
       </div>
     `;
@@ -97,9 +94,6 @@ export function getThemedHeaderMarkup(item, context = 'general') {
           <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-400/30 text-sky-400 flex items-center justify-center text-xl shadow-[0_0_20px_rgba(56,189,248,0.25)] group-hover:scale-110 transition-transform duration-300">
             <i class="fa-solid fa-crosshairs"></i>
           </div>
-          <span class="mt-2.5 text-[10px] font-mono tracking-wider uppercase font-semibold text-sky-200 px-3 py-0.5 rounded-full bg-sky-950/80 border border-sky-500/30 backdrop-blur-md shadow-sm">
-            ALPR • Velocity Pipeline
-          </span>
         </div>
       </div>
     `;
@@ -149,9 +143,6 @@ export function getThemedHeaderMarkup(item, context = 'general') {
           <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-400/30 text-amber-400 flex items-center justify-center text-xl shadow-[0_0_20px_rgba(245,158,11,0.25)] group-hover:scale-110 transition-transform duration-300">
             <i class="fa-solid fa-tower-broadcast"></i>
           </div>
-          <span class="mt-2.5 text-[10px] font-mono tracking-wider uppercase font-semibold text-amber-200 px-3 py-0.5 rounded-full bg-amber-950/80 border border-amber-500/30 backdrop-blur-md shadow-sm">
-            132kV / 33kV Step-Down Grid
-          </span>
         </div>
       </div>
     `;
@@ -197,9 +188,6 @@ export function getThemedHeaderMarkup(item, context = 'general') {
           <div class="w-12 h-12 rounded-xl bg-orange-500/10 border border-orange-400/30 text-orange-400 flex items-center justify-center text-xl shadow-[0_0_20px_rgba(249,115,22,0.25)] group-hover:scale-110 transition-transform duration-300">
             <i class="fa-solid fa-gears"></i>
           </div>
-          <span class="mt-2.5 text-[10px] font-mono tracking-wider uppercase font-semibold text-orange-200 px-3 py-0.5 rounded-full bg-orange-950/80 border border-orange-500/30 backdrop-blur-md shadow-sm">
-            410MW Combined Cycle Block
-          </span>
         </div>
       </div>
     `;
@@ -241,9 +229,6 @@ export function getThemedHeaderMarkup(item, context = 'general') {
           <div class="w-12 h-12 rounded-xl bg-amber-500/15 border border-amber-300/40 text-amber-300 flex items-center justify-center text-xl shadow-[0_0_25px_rgba(251,191,36,0.35)] group-hover:scale-110 transition-transform duration-300">
             <i class="fa-solid fa-trophy"></i>
           </div>
-          <span class="mt-2.5 text-[10px] font-mono tracking-wider uppercase font-bold text-amber-100 px-3 py-0.5 rounded-full bg-amber-950/85 border border-amber-400/50 backdrop-blur-md shadow-sm">
-            National Champion • Team Dynamite
-          </span>
         </div>
       </div>
     `;
@@ -285,9 +270,6 @@ export function getThemedHeaderMarkup(item, context = 'general') {
           <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-400/30 text-indigo-400 flex items-center justify-center text-xl shadow-[0_0_20px_rgba(99,102,241,0.25)] group-hover:scale-110 transition-transform duration-300">
             <i class="fa-solid fa-microphone-lines"></i>
           </div>
-          <span class="mt-2.5 text-[10px] font-mono tracking-wider uppercase font-semibold text-indigo-200 px-3 py-0.5 rounded-full bg-indigo-950/80 border border-indigo-500/30 backdrop-blur-md shadow-sm">
-            Technical Presentation Defense
-          </span>
         </div>
       </div>
     `;
@@ -331,9 +313,6 @@ export function getThemedHeaderMarkup(item, context = 'general') {
           <div class="w-12 h-12 rounded-xl bg-teal-500/10 border border-teal-400/30 text-teal-400 flex items-center justify-center text-xl shadow-[0_0_20px_rgba(20,184,166,0.25)] group-hover:scale-110 transition-transform duration-300">
             <i class="fa-solid fa-palette"></i>
           </div>
-          <span class="mt-2.5 text-[10px] font-mono tracking-wider uppercase font-semibold text-teal-200 px-3 py-0.5 rounded-full bg-teal-950/80 border border-teal-500/30 backdrop-blur-md shadow-sm">
-            Graphic Design Masterclass
-          </span>
         </div>
       </div>
     `;
@@ -381,9 +360,6 @@ export function getThemedHeaderMarkup(item, context = 'general') {
           <div class="w-12 h-12 rounded-xl bg-indigo-500/15 border border-indigo-400/40 text-indigo-300 flex items-center justify-center text-xl shadow-[0_0_22px_rgba(99,102,241,0.3)] group-hover:scale-110 transition-transform duration-300">
             <i class="fa-solid fa-microphone-lines"></i>
           </div>
-          <span class="mt-2.5 text-[10px] font-mono tracking-wider uppercase font-bold text-indigo-100 px-3 py-0.5 rounded-full bg-indigo-950/85 border border-indigo-400/40 backdrop-blur-md shadow-sm">
-            Elevate Your Career • Stage Host
-          </span>
           <span class="mt-1.5 text-[9px] font-mono text-slate-400 flex items-center gap-1">
             <i class="fa-solid fa-camera-retro text-[8px] text-brand-400"></i> Event Photos Coming Soon
           </span>
@@ -408,9 +384,6 @@ export function getThemedHeaderMarkup(item, context = 'general') {
         <div class="w-12 h-12 rounded-xl bg-brand-500/10 border border-brand-400/30 text-brand-400 flex items-center justify-center text-xl shadow-[0_0_20px_rgba(20,184,166,0.25)] group-hover:scale-110 transition-transform duration-300">
           <i class="${item.icon || 'fa-solid fa-microchip'}"></i>
         </div>
-        <span class="mt-2.5 text-[10px] font-mono tracking-wider uppercase font-semibold text-brand-200 px-3 py-0.5 rounded-full bg-brand-950/80 border border-brand-500/30 backdrop-blur-md shadow-sm">
-          ${item.badge || item.category || 'Technical Program'}
-        </span>
       </div>
     </div>
   `;

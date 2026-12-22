@@ -1,15 +1,15 @@
 import { initThemeToggle } from './theme.js';
 import { projectsData } from './data/projects.js?v=3.3';
-import { renderProjects } from './components/renderProjects.js?v=3.3';
+import { renderProjects } from './components/renderProjects.js?v=3.4';
 import { postersData } from './data/posters.js';
-import { renderPosters } from './components/renderPosters.js';
+import { renderPosters } from './components/renderPosters.js?v=3.4';
 import { awardsData } from './data/awards.js';
-import { renderAwards } from './components/renderAwards.js';
+import { renderAwards } from './components/renderAwards.js?v=3.4';
 import { speakingData } from './data/speaking.js';
-import { renderSpeaking } from './components/renderSpeaking.js';
+import { renderSpeaking } from './components/renderSpeaking.js?v=3.4';
 import { experienceData } from './data/experience.js';
 import { auditData, trainingCourses, industrialVisits } from './data/training.js';
-import { getThemedHeaderMarkup } from './components/cardBanners.js';
+import { getThemedHeaderMarkup } from './components/cardBanners.js?v=3.4';
 
 document.addEventListener('DOMContentLoaded', () => {
   // Theme Toggle
@@ -41,7 +41,7 @@ document.addEventListener('DOMContentLoaded', () => {
             ${exp.highlights.map(item => `<li>${item}</li>`).join('')}
           </ul>
         </div>
-        <span class="text-xs font-mono font-semibold px-3 py-1 rounded-full bg-white/60 dark:bg-white/[0.05] border border-slate-200/60 dark:border-white/10 text-slate-600 dark:text-slate-300 whitespace-nowrap self-start shadow-sm">
+        <span class="text-xs font-mono font-semibold text-slate-500 dark:text-slate-400 whitespace-nowrap self-start">
           ${exp.period}
         </span>
       </div>
@@ -77,12 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
         </div>
         <div class="lg:col-span-8 flex flex-col justify-between py-0.5">
           <div>
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-brand-700 dark:text-brand-300 bg-brand-500/10 dark:bg-brand-950/60 px-2.5 py-0.5 rounded border border-brand-300/40 dark:border-brand-800/40 shadow-sm">
-                ${auditData.badge}
-              </span>
-              <span class="text-xs font-mono text-brand-600 dark:text-brand-400 font-semibold">${auditData.period}</span>
-            </div>
+            <span class="block text-xs font-mono text-brand-600 dark:text-brand-400 font-semibold mb-1">${auditData.period}</span>
 
             <h3 class="font-display font-bold text-slate-900 dark:text-white text-base sm:text-lg mb-1 flex items-center gap-2 group-hover:text-brand-600 dark:group-hover:text-brand-400 transition">
               ${auditData.title}
@@ -107,10 +102,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">${auditData.description}</p>
           </div>
 
-          <div class="pt-3 border-t border-slate-200/60 dark:border-slate-800/80 flex flex-wrap items-center justify-between gap-2">
-            <div class="flex flex-wrap gap-1.5">
-              ${auditData.tags.map(t => `<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-white/60 dark:bg-white/[0.05] border border-slate-200/60 dark:border-white/10 text-slate-600 dark:text-slate-300">${t}</span>`).join('')}
-            </div>
+          <div class="pt-3 border-t border-slate-200/60 dark:border-slate-800/80 flex items-center justify-end gap-2">
             <span class="font-semibold text-brand-600 dark:text-brand-400 group-hover:text-brand-500 flex items-center gap-1.5 text-xs transition">
               View Detailed Audit & Photos <i class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition"></i>
             </span>
@@ -152,11 +144,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 <i class="fa-solid fa-camera-retro text-brand-400"></i> ${course.photoCount}
               </span>
             ` : '<span></span>'}
-            ${course.caseStudyUrl ? `
-              <span class="text-[9px] font-mono text-white/90 flex items-center gap-1 bg-black/60 backdrop-blur-md px-2 py-0.5 rounded border border-white/20">
-                <span>Fieldwork & Photos</span> <i class="fa-solid fa-arrow-right text-[8px]"></i>
-              </span>
-            ` : ''}
           </div>
         </div>
       ` : getThemedHeaderMarkup(course, 'training');
@@ -177,10 +164,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 <span class="text-xs font-mono text-slate-400 whitespace-nowrap self-start mt-1 sm:mt-0">${course.period}</span>
               </div>
               <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-2 line-clamp-2">${course.description}</p>
-            </div>
-            <div class="flex flex-wrap items-center gap-1.5 shrink-0 mt-auto mb-1 overflow-hidden max-h-[24px]">
-              <span class="text-[10px] font-mono font-semibold px-2 py-0.5 rounded bg-brand-500/10 dark:bg-brand-950/60 text-brand-700 dark:text-brand-300 border border-brand-300/40 dark:border-brand-800/40 shadow-sm">${course.durationTag}</span>
-              ${course.tags.map(tag => `<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-white/60 dark:bg-white/[0.05] border border-slate-200/60 dark:border-white/10 text-slate-600 dark:text-slate-300">${tag}</span>`).join('')}
             </div>
           </div>
           <div class="flex items-center justify-between gap-2 pt-2 border-t border-slate-200/60 dark:border-slate-800/80 shrink-0 mt-auto">
@@ -227,19 +210,10 @@ document.addEventListener('DOMContentLoaded', () => {
               <span class="text-[10px] font-mono font-semibold text-white flex items-center gap-1.5 drop-shadow">
                 <i class="fa-solid fa-camera-retro text-brand-400"></i> 18 Photos
               </span>
-              ${visit.caseStudyUrl ? `
-                <span class="text-[9px] font-mono text-white/90 bg-black/60 backdrop-blur-md px-2 py-0.5 rounded border border-white/20">
-                  <span>Visit Study</span> <i class="fa-solid fa-arrow-right text-[8px]"></i>
-                </span>
-              ` : ''}
             </div>
           </div>
         `
         : getThemedHeaderMarkup(visit, 'visit');
-
-      const tagPills = (visit.tags || [])
-        .map(tag => `<span class="text-[10px] font-mono px-2 py-0.5 rounded bg-white/60 dark:bg-white/[0.05] border border-slate-200/60 dark:border-white/10 text-slate-600 dark:text-slate-300">${tag}</span>`)
-        .join('');
 
       const cursorClass = visit.caseStudyUrl ? 'cursor-pointer group' : '';
       const dataUrlAttr = visit.caseStudyUrl ? `data-url="${visit.caseStudyUrl}"` : '';
@@ -261,10 +235,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <div class="flex-1 min-h-0 overflow-hidden flex flex-col justify-between">
             <div>
               ${mediaBlock}
-              <div class="flex items-center justify-between mb-1">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400 bg-brand-500/10 dark:bg-brand-950/60 px-2 py-0.5 rounded border border-brand-300/40 dark:border-brand-800/40 shadow-sm">
-                  ${visit.badge || 'Field Study'}
-                </span>
+              <div class="flex items-center justify-end mb-1">
                 <span class="text-xs font-mono text-slate-400">${visit.period}</span>
               </div>
 
@@ -278,10 +249,6 @@ document.addEventListener('DOMContentLoaded', () => {
               <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-2 line-clamp-2">
                 ${visit.description}
               </p>
-            </div>
-
-            <div class="flex flex-wrap gap-1.5 shrink-0 mt-auto mb-1 overflow-hidden max-h-[24px]">
-              ${tagPills}
             </div>
           </div>
 
