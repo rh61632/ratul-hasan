@@ -1,4 +1,4 @@
-import { getThemedHeaderMarkup } from './cardBanners.js?v=3.4';
+import { getThemedHeaderMarkup } from './cardBanners.js?v=3.5';
 
 export function renderProjects(projects, targetElementId) {
   const container = document.getElementById(targetElementId);

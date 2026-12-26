@@ -5,9 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Resource-Efficient sEMG-Driven Prosthetic Arm | Undergraduate Thesis Overview</title>
 
+  <!-- Early Theme Sync -->
+  <script>
+    const urlTheme = new URLSearchParams(window.location.search).get('theme');
+    if (urlTheme === 'dark' || (!urlTheme && (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)))) {
+      document.documentElement.classList.add('dark');
+    } else {
+      document.documentElement.classList.remove('dark');
+    }
+  </script>
+
   <!-- OpenGraph Metadata -->
   <meta property="og:title" content="Resource-Efficient sEMG-Driven Prosthetic Arm | B.Sc. Thesis">
-  <meta property="og:description" content="Overview of an undergraduate B.Sc. capstone thesis developing an accessible, sEMG-driven transradial prosthetic arm prototype with embedded machine learning. Detailed methodology and results withheld pending publication.">
+  <meta property="og:description" content="Undergraduate B.Sc. capstone thesis at the Myo-Neuro Intelligence Laboratory (MNIL), Dept. of EEE, JUST developing an accessible sEMG-driven transradial prosthetic arm prototype. Technical schematics, datasets, and benchmarks withheld pending peer-reviewed publication.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://rh61632.github.io/projects/prosthetic-arm.html">
   <meta property="og:image" content="https://rh61632.github.io/assets/images/thumbnails/prosthetic.jpg">
@@ -107,59 +117,144 @@
         Resource-Efficient sEMG-Driven Prosthetic Arm
       </h1>
       <p class="text-lg sm:text-xl font-medium text-slate-700 dark:text-slate-200 leading-snug">
-        Undergraduate B.Sc. Capstone Thesis — Accessible Myoelectric Prosthetics &amp; Embedded Machine Learning
+        Development of a Low-Cost Intelligent Transradial Prototype Using Surface EMG and Edge-Deployed Deep Learning
       </p>
       <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed text-justify">
-        End-to-end conceptual design, prototyping, and validation of an accessible transradial prosthetic arm driven by surface electromyography (sEMG) and on-device machine learning. Developed to explore practical, low-cost myoelectric control for everyday assistive hand actuation without relying on bulky or expensive external compute hardware.
+        Completed as an undergraduate B.Sc. capstone thesis at Jashore University of Science and Technology (JUST), this research investigates an accessible, standalone transradial prosthetic arm driven by non-invasive surface electromyography (sEMG) and on-device deep learning. The work brings together biosignal acquisition, human-subject evaluation, embedded intelligence, and 3D-printed mechatronic prototyping to address the affordability and usability gap in assistive upper-limb rehabilitation.
       </p>
     </div>
 
-    <!-- Academic Metadata & Publication Non-Disclosure Notice -->
+    <!-- Academic Profile, People, University & Publication Notice -->
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-      <!-- Authors & Institutional Card -->
-      <div class="lg:col-span-7 p-6 sm:p-7 rounded-3xl bg-white/70 dark:bg-surface-card/60 backdrop-blur-2xl border border-white/80 dark:border-white/10 shadow-[0_8px_32px_0_rgba(31,38,135,0.06)] dark:shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] space-y-4">
+      <!-- Left: Thesis Metadata, People & University -->
+      <div class="lg:col-span-7 p-6 sm:p-7 rounded-3xl bg-white/70 dark:bg-surface-card/60 backdrop-blur-2xl border border-white/80 dark:border-white/10 shadow-[0_8px_32px_0_rgba(31,38,135,0.06)] dark:shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] space-y-5">
         <div class="flex items-center gap-2.5 text-xs font-mono font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400">
           <i class="fa-solid fa-university text-sm"></i>
-          <span>Academic Affiliation &amp; Research Team</span>
+          <span>Thesis Metadata, People &amp; University</span>
         </div>
+
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
-          <div class="space-y-1 p-3.5 rounded-2xl bg-white/60 dark:bg-white/[0.03] border border-slate-200/60 dark:border-white/[0.06]">
+          <!-- Student Investigators -->
+          <div class="space-y-2 p-4 rounded-2xl bg-white/60 dark:bg-white/[0.03] border border-slate-200/60 dark:border-white/[0.06]">
             <span class="text-[11px] font-mono text-slate-400 block uppercase">Student Investigators</span>
-            <div class="font-bold text-slate-900 dark:text-white text-sm">Md. Ratul Hasan <span class="font-normal text-slate-400 font-mono">(201107)</span></div>
-            <div class="font-bold text-slate-900 dark:text-white text-sm">Syed Shakib Shahriar Islam <span class="font-normal text-slate-400 font-mono">(201102)</span></div>
-            <p class="text-[11px] text-slate-500 dark:text-slate-400 pt-1">B.Sc. in Electrical and Electronic Engineering</p>
+            <div>
+              <div class="font-bold text-slate-900 dark:text-white text-sm">Md. Ratul Hasan</div>
+              <p class="text-[11px] font-mono text-slate-500 dark:text-slate-400">Student ID: 201107</p>
+              <p class="text-[11px] text-slate-500 dark:text-slate-400">B.Sc. in Electrical and Electronic Engineering</p>
+            </div>
+            <div class="pt-2 border-t border-slate-200/60 dark:border-white/[0.06]">
+              <div class="font-bold text-slate-900 dark:text-white text-sm">Syed Shakib Shahriar Islam</div>
+              <p class="text-[11px] font-mono text-slate-500 dark:text-slate-400">Student ID: 201102</p>
+              <p class="text-[11px] text-slate-500 dark:text-slate-400">B.Sc. in Electrical and Electronic Engineering</p>
+            </div>
           </div>
-          <div class="space-y-1 p-3.5 rounded-2xl bg-white/60 dark:bg-white/[0.03] border border-slate-200/60 dark:border-white/[0.06]">
-            <span class="text-[11px] font-mono text-slate-400 block uppercase">Supervision &amp; Laboratory</span>
-            <div class="font-bold text-slate-900 dark:text-white text-sm">Dr. Md. Moznuzzaman</div>
-            <p class="text-[11px] text-slate-500 dark:text-slate-400">Associate Professor, Dept. of EEE</p>
-            <p class="text-[11px] text-slate-500 dark:text-slate-400"><strong>Myo-Neuro Intelligence Laboratory (MNIL)</strong></p>
-            <p class="text-[11px] text-slate-500 dark:text-slate-400">Jashore University of Science and Technology (JUST)</p>
+
+          <!-- Thesis Supervisor -->
+          <div class="space-y-2 p-4 rounded-2xl bg-white/60 dark:bg-white/[0.03] border border-slate-200/60 dark:border-white/[0.06] flex flex-col justify-between">
+            <div class="space-y-1">
+              <span class="text-[11px] font-mono text-slate-400 block uppercase">Thesis Supervisor</span>
+              <div class="font-bold text-slate-900 dark:text-white text-sm">Dr. Md. Moznuzzaman</div>
+              <p class="text-[11px] text-slate-500 dark:text-slate-400">Associate Professor</p>
+              <p class="text-[11px] text-slate-500 dark:text-slate-400">Department of Electrical and Electronic Engineering (EEE)</p>
+            </div>
+            <div class="pt-2 border-t border-slate-200/60 dark:border-white/[0.06] space-y-0.5">
+              <span class="text-[10px] font-mono text-slate-400 block uppercase">Research Group</span>
+              <p class="text-[11px] font-semibold text-brand-700 dark:text-brand-300">Myo-Neuro Intelligence Laboratory (MNIL)</p>
+            </div>
           </div>
         </div>
-        <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-200/60 dark:border-slate-800 text-[11px] text-slate-500 dark:text-slate-400 font-mono">
-          <span><i class="fa-solid fa-award text-brand-500 mr-1.5"></i>Funded by JUSTRC Grant: <strong>24-FoET-09</strong></span>
-          <span><i class="fa-regular fa-calendar text-slate-400 mr-1.5"></i>Completed: March 2026</span>
+
+        <!-- University & Faculty Breakdown -->
+        <div class="p-4 rounded-2xl bg-white/60 dark:bg-white/[0.03] border border-slate-200/60 dark:border-white/[0.06] text-xs space-y-1.5">
+          <span class="text-[11px] font-mono text-slate-400 block uppercase">Laboratory, Faculty &amp; University</span>
+          <div class="font-bold text-slate-900 dark:text-white text-sm">Jashore University of Science and Technology (JUST)</div>
+          <p class="text-slate-600 dark:text-slate-300">
+            Department of Electrical and Electronic Engineering (EEE) &bull; Faculty of Engineering and Technology
+          </p>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400">
+            Myo-Neuro Intelligence Laboratory (MNIL) &bull; Jashore 7408, Bangladesh
+          </p>
+        </div>
+
+        <!-- Degree, Grant & Status Row -->
+        <div class="space-y-2 pt-2 border-t border-slate-200/60 dark:border-slate-800 text-[11px] text-slate-500 dark:text-slate-400 font-mono">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span><i class="fa-solid fa-graduation-cap text-brand-500 mr-1.5"></i><strong class="text-slate-700 dark:text-slate-200">B.Sc. Capstone Thesis</strong> &bull; Completed &amp; Defended March 2026</span>
+          </div>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span><i class="fa-solid fa-award text-brand-500 mr-1.5"></i>Supported by Jashore University of Science and Technology Research Cell (JUSTRC) Grant: <strong class="text-slate-700 dark:text-slate-200">24-FoET-09</strong></span>
+          </div>
+          <div>
+            <span><i class="fa-solid fa-file-lines text-amber-500 mr-1.5"></i><strong class="text-slate-700 dark:text-slate-200">Manuscript Being Processed for Peer-Reviewed Journal Publication</strong></span>
+          </div>
         </div>
       </div>
 
-      <!-- Publication & Intellectual Property Notice -->
-      <div class="lg:col-span-5 p-6 sm:p-7 rounded-3xl bg-amber-500/10 dark:bg-amber-950/30 backdrop-blur-2xl border border-amber-300/60 dark:border-amber-600/30 shadow-[0_8px_32px_0_rgba(245,158,11,0.08)] space-y-3">
-        <div class="flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400">
-          <i class="fa-solid fa-file-shield text-sm"></i>
-          <span>Publication &amp; Intellectual Property Notice</span>
+      <!-- Right: Publication & Intellectual Property Notice -->
+      <div class="lg:col-span-5 p-6 sm:p-7 rounded-3xl bg-amber-500/10 dark:bg-amber-950/30 backdrop-blur-2xl border border-amber-300/60 dark:border-amber-600/30 shadow-[0_8px_32px_0_rgba(245,158,11,0.08)] flex flex-col justify-between space-y-4">
+        <div class="space-y-3">
+          <div class="flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400">
+            <i class="fa-solid fa-file-shield text-sm"></i>
+            <span>Publication &amp; Intellectual Property Notice</span>
+          </div>
+          <h4 class="text-sm font-bold font-display text-slate-900 dark:text-white">
+            Proprietary Technical Details Intentionally Withheld
+          </h4>
+          <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed text-justify">
+            Because this thesis is currently being processed for peer-reviewed journal publication, <strong>all circuit schematics, hardware architectures, sensor configurations, signal processing pipelines, deep learning model topologies, dataset protocols, bill of materials, and experimental benchmarks are intentionally withheld</strong> for now to protect original research contributions and comply with standard prior-publication policies.
+          </p>
         </div>
-        <h4 class="text-sm font-bold font-display text-slate-900 dark:text-white">
-          Technical Details Intentionally Withheld
-        </h4>
-        <p class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed text-justify">
-          This research manuscript is prepared for peer-reviewed publication. To protect original research contributions and comply with standard prior-publication policies, <strong>all circuit schematics, hardware architectures, sensor configurations, signal processing pipelines, deep learning model designs, datasets, bill of materials, and experimental benchmarks are intentionally withheld</strong> from public view.
-        </p>
-        <div class="p-3 rounded-xl bg-white/70 dark:bg-slate-900/60 border border-amber-200/80 dark:border-amber-500/20 text-[11px] text-slate-600 dark:text-slate-300 leading-normal">
-          <i class="fa-solid fa-lock text-amber-500 mr-1"></i> Full details will be shared upon formal publication, or may be discussed directly for legitimate academic and recruitment inquiries.
+        <div class="p-3.5 rounded-xl bg-white/70 dark:bg-slate-900/60 border border-amber-200/80 dark:border-amber-500/20 text-[11px] text-slate-600 dark:text-slate-300 leading-relaxed">
+          <i class="fa-solid fa-lock text-amber-500 mr-1.5"></i> This page provides the public academic context, institutional attribution, and a brief prototype demonstration. Complete technical artifacts and results will be linked following formal publication, or may be discussed directly for academic and recruitment inquiries.
         </div>
       </div>
     </div>
+
+    <!-- Section: Research Motivation & Problem Context -->
+    <section class="p-6 sm:p-8 rounded-3xl bg-white/70 dark:bg-surface-card/60 backdrop-blur-2xl border border-white/80 dark:border-white/10 shadow-[0_8px_32px_0_rgba(31,38,135,0.06)] dark:shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] space-y-6">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-lg bg-brand-500/10 dark:bg-brand-950/60 border border-brand-300/40 dark:border-brand-800/40 backdrop-blur-md flex items-center justify-center text-brand-600 dark:text-brand-400 text-sm shrink-0 shadow-sm">
+          <i class="fa-solid fa-scale-unbalanced"></i>
+        </div>
+        <h2 class="text-xl sm:text-2xl font-bold font-display text-slate-900 dark:text-white">Research Motivation &amp; Problem Context</h2>
+      </div>
+
+      <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed text-justify">
+        Upper-limb loss represents an escalating global health challenge, with the worldwide prevalence of physical impairments expanding by 49.2% between 1990 and 2019. In developing nations, traumatic transradial amputations occur frequently from industrial machinery and vehicular accidents, yet accessible prosthetic rehabilitation remains out of reach due to a profound technological and economic divide.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="p-5 rounded-2xl bg-white/60 dark:bg-white/[0.04] backdrop-blur-md border border-slate-200/70 dark:border-white/[0.08] shadow-sm space-y-2">
+          <div class="flex items-center gap-2 text-xs font-mono font-bold text-red-600 dark:text-red-400 uppercase">
+            <i class="fa-solid fa-dollar-sign text-sm"></i>
+            <span>Commercial Polarization</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed text-justify">
+            Commercial multi-articulating bionic hands offer advanced dexterity but cost $20,000–$80,000+ with proprietary servicing. Conversely, affordable options are often limited to passive cosmetic hands or body-powered hooks, contributing to abandonment rates exceeding 30%.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-white/60 dark:bg-white/[0.04] backdrop-blur-md border border-slate-200/70 dark:border-white/[0.08] shadow-sm space-y-2">
+          <div class="flex items-center gap-2 text-xs font-mono font-bold text-sky-600 dark:text-sky-400 uppercase">
+            <i class="fa-solid fa-server text-sm"></i>
+            <span>Computing &amp; Usability Bottleneck</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed text-justify">
+            Academic pattern-recognition prototypes frequently depend on high-density sensor arrays and power-hungry desktop GPUs or single-board computers that add substantial cost, heat dissipation, power draw, and boot delay.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-white/60 dark:bg-white/[0.04] backdrop-blur-md border border-slate-200/70 dark:border-white/[0.08] shadow-sm space-y-2">
+          <div class="flex items-center gap-2 text-xs font-mono font-bold text-emerald-600 dark:text-emerald-400 uppercase">
+            <i class="fa-solid fa-bullseye text-sm"></i>
+            <span>Research Objective</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed text-justify">
+            Bridge this accessibility gap with an untethered, affordable transradial prosthetic prototype capable of performing real-time myoelectric control directly on compact, resource-constrained embedded hardware.
+          </p>
+        </div>
+      </div>
+    </section>
 
     <!-- Prototype Demonstration Section -->
     <section class="bg-white/70 dark:bg-surface-card/60 backdrop-blur-2xl p-6 sm:p-8 rounded-3xl border border-white/80 dark:border-white/10 shadow-[0_8px_32px_0_rgba(31,38,135,0.06)] dark:shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] transition-all duration-300">
@@ -186,9 +281,6 @@
         <!-- Description & High-Level Focus Areas -->
         <div class="md:col-span-7 space-y-6">
           <div>
-            <span class="text-xs font-mono font-bold uppercase tracking-wider text-brand-600 dark:text-brand-400 block mb-1">
-              Physical Prototype Preview
-            </span>
             <h2 class="text-2xl sm:text-3xl font-bold font-display text-slate-900 dark:text-white">
               Real-Time Prototype Demonstration
             </h2>
@@ -197,7 +289,7 @@
             A brief demonstration of the physical prosthetic prototype responding to voluntary forearm muscle activity in real time, translating surface myoelectric intent into articulated hand postures.
           </p>
 
-          <!-- 3 Generalized Focus Cards -->
+          <!-- 3 Core Research Pillars -->
           <div class="pt-2 border-t border-slate-200/60 dark:border-slate-800 space-y-3">
             <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400">Core Research Pillars</h3>
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
@@ -224,6 +316,114 @@
               </div>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: High-Level Research Scope & Engineering Workflow -->
+    <section class="p-6 sm:p-8 rounded-3xl bg-white/70 dark:bg-surface-card/60 backdrop-blur-2xl border border-white/80 dark:border-white/10 shadow-[0_8px_32px_0_rgba(31,38,135,0.06)] dark:shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] space-y-6">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-lg bg-purple-500/10 dark:bg-purple-950/60 border border-purple-300/40 dark:border-purple-800/40 backdrop-blur-md flex items-center justify-center text-purple-600 dark:text-purple-400 text-sm shrink-0 shadow-sm">
+          <i class="fa-solid fa-diagram-project"></i>
+        </div>
+        <h2 class="text-xl sm:text-2xl font-bold font-display text-slate-900 dark:text-white">High-Level Research Scope &amp; Engineering Workflow</h2>
+      </div>
+
+      <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed text-justify">
+        At a high level, the thesis spans four integrated stages moving from non-invasive physiological sensing to a physical assistive prototype. Specific hardware designs, parameter choices, and model details are withheld pending publication.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="p-5 rounded-2xl bg-white/60 dark:bg-white/[0.04] backdrop-blur-md border border-slate-200/70 dark:border-white/[0.08] shadow-sm space-y-2">
+          <span class="text-xs font-mono font-bold text-brand-600 dark:text-brand-400 block">01</span>
+          <h3 class="text-sm font-bold font-display text-slate-900 dark:text-white">Biosignal Acquisition &amp; Conditioning</h3>
+          <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed text-justify">
+            Non-invasive forearm surface EMG capture and analog conditioning engineered for wearable, low-cost assistive operation.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-white/60 dark:bg-white/[0.04] backdrop-blur-md border border-slate-200/70 dark:border-white/[0.08] shadow-sm space-y-2">
+          <span class="text-xs font-mono font-bold text-sky-600 dark:text-sky-400 block">02</span>
+          <h3 class="text-sm font-bold font-display text-slate-900 dark:text-white">Human-Subject Protocol &amp; Signal Discipline</h3>
+          <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed text-justify">
+            Controlled volunteer evaluation designed around realistic everyday posture variations alongside automated signal quality screening.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-white/60 dark:bg-white/[0.04] backdrop-blur-md border border-slate-200/70 dark:border-white/[0.08] shadow-sm space-y-2">
+          <span class="text-xs font-mono font-bold text-purple-600 dark:text-purple-400 block">03</span>
+          <h3 class="text-sm font-bold font-display text-slate-900 dark:text-white">Edge Deep Learning Deployment</h3>
+          <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed text-justify">
+            Lightweight neural model design and optimization enabling standalone real-time gesture classification directly on resource-constrained embedded hardware.
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-white/60 dark:bg-white/[0.04] backdrop-blur-md border border-slate-200/70 dark:border-white/[0.08] shadow-sm space-y-2">
+          <span class="text-xs font-mono font-bold text-emerald-600 dark:text-emerald-400 block">04</span>
+          <h3 class="text-sm font-bold font-display text-slate-900 dark:text-white">Mechatronic Fabrication &amp; Integration</h3>
+          <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed text-justify">
+            End-to-end integration of a 3D-printed anthropomorphic hand mechanism with embedded actuation control for responsive physical gesture mimicry.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Current Scope & Future Research Horizons -->
+    <section class="p-6 sm:p-8 rounded-3xl bg-white/70 dark:bg-surface-card/60 backdrop-blur-2xl border border-white/80 dark:border-white/10 shadow-[0_8px_32px_0_rgba(31,38,135,0.06)] dark:shadow-[0_8px_32px_0_rgba(0,0,0,0.37)] space-y-6">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-lg bg-sky-500/10 dark:bg-sky-950/60 border border-sky-300/40 dark:border-sky-800/40 backdrop-blur-md flex items-center justify-center text-sky-600 dark:text-sky-400 text-sm shrink-0 shadow-sm">
+          <i class="fa-solid fa-compass"></i>
+        </div>
+        <h2 class="text-xl sm:text-2xl font-bold font-display text-slate-900 dark:text-white">Current Scope &amp; Future Research Horizons</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <!-- Current Scope & Constraints -->
+        <div class="p-5 rounded-2xl bg-white/60 dark:bg-white/[0.04] backdrop-blur-md border border-slate-200/70 dark:border-white/[0.08] shadow-sm space-y-3">
+          <div class="flex items-center gap-2 text-xs font-mono font-bold text-amber-600 dark:text-amber-400 uppercase">
+            <i class="fa-solid fa-circle-exclamation text-sm"></i>
+            <span>Current Scope &amp; Constraints</span>
+          </div>
+          <ul class="space-y-2.5 text-xs text-slate-600 dark:text-slate-300 leading-relaxed text-justify">
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-angle-right text-amber-500 mt-0.5 text-xs shrink-0"></i>
+              <span><strong>Laboratory Volunteer Cohort:</strong> Initial laboratory evaluation was conducted with able-bodied volunteers; clinical validation with transradial amputees remains an essential future stage.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-angle-right text-amber-500 mt-0.5 text-xs shrink-0"></i>
+              <span><strong>Discrete Gesture Control:</strong> Hand movements execute discrete target postures without proportional grip-force modulation.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-angle-right text-amber-500 mt-0.5 text-xs shrink-0"></i>
+              <span><strong>Absence of Sensory Feedback:</strong> The current prototype operates without tactile sensory feedback, relying on visual confirmation during grasping tasks.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Future Research Horizons -->
+        <div class="p-5 rounded-2xl bg-white/60 dark:bg-white/[0.04] backdrop-blur-md border border-slate-200/70 dark:border-white/[0.08] shadow-sm space-y-3">
+          <div class="flex items-center gap-2 text-xs font-mono font-bold text-brand-600 dark:text-brand-400 uppercase">
+            <i class="fa-solid fa-road text-sm"></i>
+            <span>Future Research Horizons</span>
+          </div>
+          <ul class="space-y-2.5 text-xs text-slate-600 dark:text-slate-300 leading-relaxed text-justify">
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-circle-check text-brand-500 mt-0.5 text-xs shrink-0"></i>
+              <span><strong>On-Device User Adaptation:</strong> Fast user-specific on-device adaptation and calibration to improve day-to-day robustness across different wearers.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-circle-check text-brand-500 mt-0.5 text-xs shrink-0"></i>
+              <span><strong>Closed-Loop Tactile Feedback:</strong> Incorporating tactile and grip-force feedback to communicate object contact and grasping pressure intuitively.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-circle-check text-brand-500 mt-0.5 text-xs shrink-0"></i>
+              <span><strong>Compact Electronics Integration:</strong> Consolidating sensing, computation, and power electronics into a compact custom layout suited for full prosthetic socket wearability.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa-solid fa-circle-check text-brand-500 mt-0.5 text-xs shrink-0"></i>
+              <span><strong>Clinical Amputee Trials:</strong> Progressing from controlled laboratory testing to clinical trials with transradial amputees to evaluate daily usability and comfort.</span>
+            </li>
+          </ul>
         </div>
       </div>
     </section>

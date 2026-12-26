@@ -1,4 +1,4 @@
-import { getThemedHeaderMarkup } from './cardBanners.js?v=3.4';
+import { getThemedHeaderMarkup } from './cardBanners.js?v=3.5';
 
 export function renderSpeaking(speakingItems, targetElementId) {
   const container = document.getElementById(targetElementId);

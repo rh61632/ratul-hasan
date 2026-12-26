@@ -29,16 +29,7 @@ export function getThemedHeaderMarkup(item, context = 'general') {
           <circle cx="280" cy="80" r="10" stroke="rgba(20, 184, 166, 0.5)" stroke-width="1.5"/>
         </svg>
 
-        <!-- Technical Corner Annotations -->
-        <div class="absolute top-2.5 left-3 text-[9px] font-mono text-teal-400/80 tracking-wider flex items-center gap-1.5">
-          <span class="w-1.5 h-1.5 rounded-full bg-teal-400 animate-pulse"></span>
-          <span>TICI // POLASH</span>
-        </div>
-        <div class="absolute top-2.5 right-3 text-[9px] font-mono text-teal-400/80 tracking-wider">
-          [ 56-HR INTENSIVE ]
-        </div>
-
-        <!-- Central Glyph & Telemetry Pill -->
+        <!-- Central Glyph -->
         <div class="relative z-10 flex flex-col items-center">
           <div class="w-10 h-10 rounded-xl bg-teal-500/10 border border-teal-400/30 text-teal-400 flex items-center justify-center text-lg shadow-[0_0_20px_rgba(20,184,166,0.25)] group-hover:scale-110 transition-transform duration-300">
             <i class="fa-solid fa-industry"></i>
@@ -80,16 +71,7 @@ export function getThemedHeaderMarkup(item, context = 'general') {
           <line x1="200" y1="113" x2="200" y2="148" stroke="rgba(56, 189, 248, 0.3)" stroke-width="1"/>
         </svg>
 
-        <!-- Technical Corner Annotations -->
-        <div class="absolute top-3 left-4 text-[9px] font-mono text-sky-400/70 tracking-wider flex items-center gap-1.5">
-          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-          <span>CV_CALIB // LIVE</span>
-        </div>
-        <div class="absolute top-3 right-4 text-[9px] font-mono text-sky-400/70 tracking-wider">
-          [ ALPR_FPS: 30 ]
-        </div>
-
-        <!-- Central Glyph & Telemetry Pill -->
+        <!-- Central Glyph -->
         <div class="relative z-10 flex flex-col items-center">
           <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-400/30 text-sky-400 flex items-center justify-center text-xl shadow-[0_0_20px_rgba(56,189,248,0.25)] group-hover:scale-110 transition-transform duration-300">
             <i class="fa-solid fa-crosshairs"></i>
@@ -129,16 +111,7 @@ export function getThemedHeaderMarkup(item, context = 'general') {
           <circle cx="280" cy="126" r="14" stroke="rgba(245, 158, 11, 0.3)" stroke-width="1.5"/>
         </svg>
 
-        <!-- Technical Corner Annotations -->
-        <div class="absolute top-3 left-4 text-[9px] font-mono text-amber-400/70 tracking-wider flex items-center gap-1.5">
-          <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
-          <span>WZPDCL // 132kV BUS</span>
-        </div>
-        <div class="absolute top-3 right-4 text-[9px] font-mono text-amber-400/70 tracking-wider">
-          [ 50Hz • SF6 PROTECTION ]
-        </div>
-
-        <!-- Central Glyph & Telemetry Pill -->
+        <!-- Central Glyph -->
         <div class="relative z-10 flex flex-col items-center">
           <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-400/30 text-amber-400 flex items-center justify-center text-xl shadow-[0_0_20px_rgba(245,158,11,0.25)] group-hover:scale-110 transition-transform duration-300">
             <i class="fa-solid fa-tower-broadcast"></i>
@@ -174,16 +147,7 @@ export function getThemedHeaderMarkup(item, context = 'general') {
           <path d="M 270 98 L 340 98" stroke="rgba(6, 182, 212, 0.3)" stroke-width="1.5" stroke-dasharray="4 2"/>
         </svg>
 
-        <!-- Technical Corner Annotations -->
-        <div class="absolute top-3 left-4 text-[9px] font-mono text-orange-400/70 tracking-wider flex items-center gap-1.5">
-          <span class="w-1.5 h-1.5 rounded-full bg-orange-400"></span>
-          <span>CCPP // DUAL_SHAFT</span>
-        </div>
-        <div class="absolute top-3 right-4 text-[9px] font-mono text-cyan-400/70 tracking-wider">
-          [ 230kV SYNC • HRSG ]
-        </div>
-
-        <!-- Central Glyph & Telemetry Pill -->
+        <!-- Central Glyph -->
         <div class="relative z-10 flex flex-col items-center">
           <div class="w-12 h-12 rounded-xl bg-orange-500/10 border border-orange-400/30 text-orange-400 flex items-center justify-center text-xl shadow-[0_0_20px_rgba(249,115,22,0.25)] group-hover:scale-110 transition-transform duration-300">
             <i class="fa-solid fa-gears"></i>
@@ -215,16 +179,7 @@ export function getThemedHeaderMarkup(item, context = 'general') {
           <circle cx="200" cy="98" r="58" stroke="rgba(251, 191, 36, 0.12)" stroke-width="1"/>
         </svg>
 
-        <!-- Technical Corner Annotations -->
-        <div class="absolute top-3 left-4 text-[9px] font-mono text-amber-300/80 tracking-wider flex items-center gap-1.5">
-          <span class="w-1.5 h-1.5 rounded-full bg-amber-300 animate-ping"></span>
-          <span>CHAMPION // BD SECTION</span>
-        </div>
-        <div class="absolute top-3 right-4 text-[9px] font-mono text-amber-300/80 tracking-wider">
-          [ 1ST PLACE NATIONWIDE ]
-        </div>
-
-        <!-- Central Glyph & Championship Pill -->
+        <!-- Central Glyph -->
         <div class="relative z-10 flex flex-col items-center">
           <div class="w-12 h-12 rounded-xl bg-amber-500/15 border border-amber-300/40 text-amber-300 flex items-center justify-center text-xl shadow-[0_0_25px_rgba(251,191,36,0.35)] group-hover:scale-110 transition-transform duration-300">
             <i class="fa-solid fa-trophy"></i>
@@ -256,16 +211,7 @@ export function getThemedHeaderMarkup(item, context = 'general') {
           <path d="M 80 98 Q 120 128 160 98 T 240 98 T 320 98" fill="none" stroke="rgba(168, 85, 247, 0.2)" stroke-width="1"/>
         </svg>
 
-        <!-- Technical Corner Annotations -->
-        <div class="absolute top-3 left-4 text-[9px] font-mono text-indigo-400/70 tracking-wider flex items-center gap-1.5">
-          <span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span>
-          <span>PRESENTATION // DEFENSE</span>
-        </div>
-        <div class="absolute top-3 right-4 text-[9px] font-mono text-indigo-400/70 tracking-wider">
-          [ 2ND RUNNER-UP ]
-        </div>
-
-        <!-- Central Glyph & Telemetry Pill -->
+        <!-- Central Glyph -->
         <div class="relative z-10 flex flex-col items-center">
           <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-400/30 text-indigo-400 flex items-center justify-center text-xl shadow-[0_0_20px_rgba(99,102,241,0.25)] group-hover:scale-110 transition-transform duration-300">
             <i class="fa-solid fa-microphone-lines"></i>
@@ -299,16 +245,7 @@ export function getThemedHeaderMarkup(item, context = 'general') {
           <circle cx="320" cy="140" r="3" fill="rgba(20, 184, 166, 0.5)"/>
         </svg>
 
-        <!-- Technical Corner Annotations -->
-        <div class="absolute top-3 left-4 text-[9px] font-mono text-teal-400/70 tracking-wider flex items-center gap-1.5">
-          <span class="w-1.5 h-1.5 rounded-full bg-teal-400"></span>
-          <span>EXPEDITION // MASTERCLASS</span>
-        </div>
-        <div class="absolute top-3 right-4 text-[9px] font-mono text-teal-400/70 tracking-wider">
-          [ HONORARY SPEAKER CREST ]
-        </div>
-
-        <!-- Central Glyph & Telemetry Pill -->
+        <!-- Central Glyph -->
         <div class="relative z-10 flex flex-col items-center">
           <div class="w-12 h-12 rounded-xl bg-teal-500/10 border border-teal-400/30 text-teal-400 flex items-center justify-center text-xl shadow-[0_0_20px_rgba(20,184,166,0.25)] group-hover:scale-110 transition-transform duration-300">
             <i class="fa-solid fa-palette"></i>
@@ -346,16 +283,7 @@ export function getThemedHeaderMarkup(item, context = 'general') {
           <circle cx="200" cy="98" r="56" stroke="rgba(56, 189, 248, 0.16)" stroke-width="1"/>
         </svg>
 
-        <!-- Technical Corner Annotations -->
-        <div class="absolute top-3 left-4 text-[9px] font-mono text-indigo-300/80 tracking-wider flex items-center gap-1.5">
-          <span class="w-1.5 h-1.5 rounded-full bg-cyan-400 animate-pulse"></span>
-          <span>SR DREAM IT // CENTRAL GALLERY</span>
-        </div>
-        <div class="absolute top-3 right-4 text-[9px] font-mono text-indigo-300/80 tracking-wider">
-          [ STAGE ANCHOR & EMCEE ]
-        </div>
-
-        <!-- Central Glyph & Telemetry Pill -->
+        <!-- Central Glyph -->
         <div class="relative z-10 flex flex-col items-center">
           <div class="w-12 h-12 rounded-xl bg-indigo-500/15 border border-indigo-400/40 text-indigo-300 flex items-center justify-center text-xl shadow-[0_0_22px_rgba(99,102,241,0.3)] group-hover:scale-110 transition-transform duration-300">
             <i class="fa-solid fa-microphone-lines"></i>

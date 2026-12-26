@@ -1,15 +1,15 @@
 import { initThemeToggle } from './theme.js';
-import { projectsData } from './data/projects.js?v=3.5';
-import { renderProjects } from './components/renderProjects.js?v=3.4';
+import { projectsData } from './data/projects.js?v=3.7';
+import { renderProjects } from './components/renderProjects.js?v=3.5';
 import { postersData } from './data/posters.js';
 import { renderPosters } from './components/renderPosters.js?v=3.4';
 import { awardsData } from './data/awards.js';
-import { renderAwards } from './components/renderAwards.js?v=3.4';
+import { renderAwards } from './components/renderAwards.js?v=3.5';
 import { speakingData } from './data/speaking.js';
-import { renderSpeaking } from './components/renderSpeaking.js?v=3.4';
+import { renderSpeaking } from './components/renderSpeaking.js?v=3.5';
 import { experienceData } from './data/experience.js';
 import { auditData, trainingCourses, industrialVisits } from './data/training.js';
-import { getThemedHeaderMarkup } from './components/cardBanners.js?v=3.4';
+import { getThemedHeaderMarkup } from './components/cardBanners.js?v=3.5';
 
 document.addEventListener('DOMContentLoaded', () => {
   // Theme Toggle
